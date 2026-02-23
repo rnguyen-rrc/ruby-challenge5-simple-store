@@ -55,6 +55,8 @@ group :development, :test do
 
   # Gem Faker
   gem "faker"
+
+  gem "csv"
 end
 
 group :development do
