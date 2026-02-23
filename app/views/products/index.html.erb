@@ -1,12 +1,18 @@
-<h1>All Products</h1>
+<h1>Products</h1>
 
-<ul>
-  <% @products.each do |product| %>
-    <li>
-      <strong><%= link_to product.title, product_path(product) %></strong><br>
-      Price: $<%= product.price %><br>
-      Stock: <%= product.stock_quantity %>
-    </li>
-    <hr>
-  <% end %>
-</ul>
+<% @products.each do |product| %>
+  <div>
+    <h3>
+      <%= link_to product.title, product_path(product) %>
+    </h3>
+
+    <p>
+      Category: <strong><%= product.category.name %></strong>
+    </p>
+
+    <p>
+      Price: $<%= product.price %>
+    </p>
+  </div>
+  <hr>
+<% end %>
